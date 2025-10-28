@@ -1,8 +1,3 @@
-Perfeito, Alessandro 👌
-Abaixo está a **versão final revisada do plano de seminário NoSQL**, mantendo toda a estrutura extraordinária que você já tinha, **mas agora com as atividades e dinâmicas deixadas totalmente a critério de cada grupo** — reforçando a autonomia dos alunos.
-
----
-
 # 🧭 **Seminário Prático — Bancos de Dados NoSQL**
 
 ## 🎯 **Objetivo Geral**
@@ -191,8 +186,3 @@ O tempo e materiais indicados são meramente ilustrativos, podendo diferir confo
 | Domínio técnico                   | 25%  |
 | Criatividade e autonomia          | 25%  |
 | Envolvimento e trabalho em equipe | 25%  |
-
-
-
-
-Quer que eu gere agora essa versão em **Word (.docx)** com formatação bonita, ícones e espaços para preencher, pronta pra você postar no Teams?
